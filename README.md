@@ -16,6 +16,6 @@
 - **State** — `js/states.js`: статуси заявки та допустимі переходи; використовується в `js/admin.js`.
 
 ## Структура
-`index.html`, `index.html` (клієнт), `admin.html` (адміністратор), `css/style.css`, `js/{api,states,client,admin}.js`, `db.json`, `docs/task.md`.
+`index.html` (клієнт), `admin.html` (адміністратор), `css/style.css`, `js/{api,states,client,admin}.js`, `db.json`, `docs/task.md`.
 
 Сторінки не мають серверного захисту доступу (за умовою ролі не реалізуються).
