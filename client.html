@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Нерухомість</title><link rel="stylesheet" href="css/style.css"></head><body><header><h1>Нерухомість: перегляди та облік</h1><nav><a href="client.html" class="on">Клієнт</a> &nbsp; <a href="admin.html">Адміністратор</a></nav></header><main><p id="message" class="msg" role="status"></p>
+<section><h2>Пошук нерухомості</h2><div class="row">
+<label>Пошук<input id="q" placeholder="Місто, вулиця, слово"></label>
+<label>Тип<select id="type"><option value="">Усі</option><option value="flat">Квартира</option><option value="house">Будинок</option><option value="commercial">Комерційна</option></select></label>
+<label>Операція<select id="deal"><option value="">Усі</option><option value="sale">Продаж</option><option value="rent">Оренда</option></select></label>
+<label>Сортування<select id="sort"><option value="price:asc">Ціна: від меншої</option><option value="price:desc">Ціна: від більшої</option><option value="area:desc">Площа: більша</option></select></label></div>
+<div id="offers" class="grid"></div></section>
+<section><h2>Заявка на перегляд</h2><form id="form" class="box" novalidate><input type="hidden" id="offerId">
+<p id="chosen">Пропозицію не обрано</p><p id="e-chosen" class="err-text"></p><div class="row">
+<label>Ім’я<input id="name" autocomplete="name"><span id="e-name" class="err-text"></span></label>
+<label>Телефон<input id="phone" type="tel" placeholder="+380501112233"><span id="e-phone" class="err-text"></span></label>
+<label>Дата й час перегляду<input id="date" type="datetime-local"><span id="e-date" class="err-text"></span></label></div>
+<label>Коментар<textarea id="comment" rows="2"></textarea></label><br><button>Надіслати заявку</button></form></section>
+<section><h2>Статус моєї заявки</h2><div class="row"><label>Телефон із заявки<input id="lookup" type="tel"></label><button id="refresh" type="button">Оновити</button></div><div id="status" class="grid"></div></section>
+</main><script src="js/api.js"></script><script src="js/states.js"></script><script src="js/client.js"></script></body></html>

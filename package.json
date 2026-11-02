@@ -1,0 +1,7 @@
+{
+  "name": "real-estate-operations",
+  "version": "1.0.0",
+  "description": "Інформаційна система операцій з нерухомістю (курсовий проєкт КПЗ)",
+  "scripts": { "start": "json-server --watch db.json --port 5000" },
+  "devDependencies": { "json-server": "0.17.4" }
+}

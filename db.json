@@ -1,0 +1,13 @@
+{
+  "offers": [
+    {"id":"1","title":"Світла 2-кімнатна біля парку","type":"flat","deal":"sale","city":"Івано-Франківськ","address":"вул. Мазепи, 12","area":58,"rooms":2,"price":62000,"status":"available","description":"Євроремонт, 4 поверх, балкон."},
+    {"id":"2","title":"Студія в новобудові","type":"flat","deal":"rent","city":"Івано-Франківськ","address":"вул. Вовчинецька, 100","area":28,"rooms":1,"price":350,"status":"available","description":"Меблі й техніка, інтернет у вартості."},
+    {"id":"3","title":"Будинок із садом","type":"house","deal":"sale","city":"Калуш","address":"вул. Лісова, 5","area":140,"rooms":5,"price":135000,"status":"available","description":"Ділянка 10 соток, гараж."},
+    {"id":"4","title":"Офіс у центрі","type":"commercial","deal":"rent","city":"Коломия","address":"пл. Просвіти, 3","area":75,"rooms":3,"price":900,"status":"available","description":"Окремий вхід, паркомісце."},
+    {"id":"5","title":"1-кімнатна біля університету","type":"flat","deal":"sale","city":"Івано-Франківськ","address":"вул. Карпатська, 15","area":36,"rooms":1,"price":41000,"status":"closed","description":"Продано, зберігається в архіві."}
+  ],
+  "requests": [
+    {"id":"1","offerId":"1","name":"Ірина Коваль","phone":"+380501112233","date":"2026-11-10T10:00","comment":"Зручно з дитиною","status":"new","createdAt":"2026-11-01T09:00","history":[{"status":"new","at":"2026-11-01T09:00"}]},
+    {"id":"2","offerId":"2","name":"Андрій Шевчук","phone":"+380677778899","date":"2026-11-08T15:30","comment":"","status":"confirmed","createdAt":"2026-10-30T12:10","history":[{"status":"new","at":"2026-10-30T12:10"},{"status":"confirmed","at":"2026-10-31T08:00"}]}
+  ]
+}

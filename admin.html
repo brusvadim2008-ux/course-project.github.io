@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Нерухомість</title><link rel="stylesheet" href="css/style.css"></head><body><header><h1>Нерухомість: перегляди та облік</h1><nav><a href="client.html">Клієнт</a> &nbsp; <a href="admin.html" class="on">Адміністратор</a></nav></header><main><p id="message" class="msg" role="status"></p>
+<section><div class="row"><h2 style="flex:1">Показники</h2><button id="refresh" class="sec">Оновити дані</button><button id="export" class="sec">Експорт заявок (CSV)</button></div><div id="stats" class="stats card"></div></section>
+<section><h2>Заявки на перегляд</h2><div class="scroll card"><table><thead><tr><th>Заявка</th><th>Об’єкт</th><th>Клієнт</th><th>Перегляд</th><th>Дії та історія</th></tr></thead><tbody id="reqRows"><tr><td colspan="5">Завантаження…</td></tr></tbody></table></div></section>
+<section><h2>Пропозиції</h2><div class="scroll card"><table><thead><tr><th>Об’єкт</th><th>Тип</th><th>Ціна</th><th>Статус</th><th>Дії</th></tr></thead><tbody id="offerRows"></tbody></table></div></section>
+<section><h2>Додати або змінити пропозицію</h2><form id="offerForm" class="box" novalidate><input type="hidden" id="f-id"><div class="row">
+<label>Назва<input id="f-title"></label><label>Місто<input id="f-city"></label><label>Адреса<input id="f-address"></label></div><div class="row">
+<label>Тип<select id="f-type"><option value="flat">Квартира</option><option value="house">Будинок</option><option value="commercial">Комерційна</option></select></label>
+<label>Операція<select id="f-deal"><option value="sale">Продаж</option><option value="rent">Оренда</option></select></label>
+<label>Статус<select id="f-status"><option value="available">Доступна</option><option value="closed">Закрита</option></select></label>
+<label>Площа, м²<input id="f-area" type="number" step="any"></label><label>Кімнат<input id="f-rooms" type="number"></label><label>Ціна, $<input id="f-price" type="number"></label></div>
+<label>Опис<textarea id="f-description" rows="2"></textarea></label><p id="f-err" class="err-text"></p><button id="save">Додати пропозицію</button> <button id="cancel" type="button" class="sec">Скасувати</button></form></section>
+</main><script src="js/api.js"></script><script src="js/states.js"></script><script src="js/admin.js"></script></body></html>
