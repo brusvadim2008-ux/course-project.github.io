@@ -8,8 +8,8 @@ async function loadOffers() {
   $("#offers").innerHTML = '<p class="mute">Завантаження…</p>';
   try {
     offers = await repo.getOffers(p);
-    $("#offers").innerHTML = offers.length ? offers.map(o => `<article class="card"><h3>${esc(o.title)}</h3>
-      <p class="mute">${DEALS[o.deal]} · ${TYPES[o.type]} · ${esc(o.city)}, ${esc(o.address)}</p>
+    $("#offers").innerHTML = offers.length ? offers.map(o => `<article class="card"><div class="thumb t-${esc(o.type)}">${{flat:"🏢",house:"🏡",commercial:"🏬"}[o.type]||"🏠"}<span class="badge">${DEALS[o.deal]}</span></div><h3>${esc(o.title)}</h3>
+      <p class="mute">${TYPES[o.type]} · ${esc(o.city)}, ${esc(o.address)}</p>
       <p>${o.area} м², кімнат: ${o.rooms}</p><p>${esc(o.description)}</p><p class="price">${money(o.price)}</p>
       <button data-id="${esc(o.id)}" ${o.status !== "available" ? "disabled" : ""}>${o.status === "available" ? "Записатися на перегляд" : "Недоступно"}</button></article>`).join("")
       : '<p class="mute">Нічого не знайдено. Змініть умови пошуку.</p>';
