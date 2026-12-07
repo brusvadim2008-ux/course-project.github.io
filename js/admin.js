@@ -7,7 +7,7 @@ const resetForm = () => { $("#offerForm").reset(); $("#f-id").value = ""; $("#sa
 async function load() {
   try {
     [offers, requests] = await Promise.all([repo.getOffers(), repo.getRequests({ _sort: "createdAt", _order: "desc" })]);
-    render(); msg("");
+    render();
   } catch (e) { msg(e.message, "err"); }
 }
 function render() {
